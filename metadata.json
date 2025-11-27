@@ -1,0 +1,8 @@
+{
+  "name": "Orbit - Your Personal AI Companion",
+  "description": "Orbit is a personal AI companion that generates a daily or weekly morning briefing, including an audio podcast, a clean written article, and personalised tasks. It learns what you care about and delivers fresh, relevant content to help you learn, act, and grow.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
